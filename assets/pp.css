@@ -595,3 +595,38 @@ a.card:hover .ph img{transform:scale(1.04)}
   .photo-row.two figure{height:auto;aspect-ratio:4/3}
 }
 .story-who{display:inline-flex;align-items:center}
+
+/* ---------- 특화 시스템 · 전체 메뉴 · 시술 그룹 사진 ---------- */
+.points li.has-pic{padding-top:0;overflow:hidden}
+.points li.has-pic::before{margin-top:24px}
+.pt-pic{margin:0 -30px 0;aspect-ratio:16/10;overflow:hidden;background:#eee}
+.pt-pic img{display:block;width:100%;height:100%;object-fit:cover}
+.pt-pic.cut,.pg-pic.cut{background:linear-gradient(180deg,#FCE8EF,#FDF3F6)}
+.pt-pic.cut img,.pg-pic.cut img{object-fit:contain;object-position:50% 100%;padding-top:10px}
+.gnb-wrap{display:grid;grid-template-columns:1fr 280px;gap:48px}
+.gnb-wrap .gnb-in{padding-left:0;padding-right:0}
+.gnb-side{padding:36px 0 40px}
+.gnb-side figure{margin:0 0 16px;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#eee}
+.gnb-side figure img{display:block;width:100%;height:100%;object-fit:cover}
+.gnb-side p{margin:0 0 16px;font-size:13px;line-height:1.7;color:var(--mute)}
+.gnb-side p b{display:block;font-size:16px;color:var(--ink)}
+.gnb-side a{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:6px;font-size:15px;font-weight:700}
+.gnb-side a+a{margin-top:8px}
+.gnb-side svg{width:18px;height:18px}
+.gnb-side .gs-k{background:#FEE500;color:#191919}
+.gnb-side .gs-t{background:var(--navy);color:#fff}
+.prog-group.has-pic{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:start}
+.pg-pic{margin:0;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:#eee}
+.pg-pic img{display:block;width:100%;height:100%;object-fit:cover}
+.prog-group.has-pic .prog-list{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1200px){.gnb-wrap{grid-template-columns:1fr 240px;gap:32px}}
+@media (max-width:1024px){
+  .gnb-wrap{display:block}.gnb-side{display:none}
+  .prog-group.has-pic{grid-template-columns:1fr;gap:20px}
+  .pg-pic{aspect-ratio:16/7}
+  .pg-pic.cut{aspect-ratio:16/9}
+}
+@media (max-width:640px){.prog-group.has-pic .prog-list{grid-template-columns:1fr}}
+.space-grid .tall{grid-row:1/3}.space-grid .tall img{object-position:34% 50%}
+@media (max-width:640px){.space-grid .tall{grid-column:1/3;grid-row:auto;aspect-ratio:4/3}}
+.points li.has-pic{display:flex;flex-direction:column}.points li.has-pic .pt-pic{order:-1}

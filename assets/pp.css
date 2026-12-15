@@ -504,3 +504,23 @@ a.card:hover .ph img{transform:scale(1.04)}
   .gnb-in{grid-template-columns:1fr}
   .ft-top{flex-direction:column}
 }
+
+/* ---------- 메인 사진 (원내·학술) ---------- */
+.space-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.space-grid figure,.acad-photos figure{margin:0;position:relative}
+.space-grid figure{overflow:hidden;border-radius:6px;background:#eee}
+.space-grid .big{grid-row:1/3}
+.space-grid .wide{grid-column:2/4}
+.space-grid img{display:block;width:100%;height:100%;object-fit:cover}
+.space-grid figcaption{position:absolute;left:0;bottom:0;padding:7px 14px;font-size:13px;font-weight:600;color:#fff;background:rgba(0,30,52,.62)}
+.acad-photos{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.acad-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.acad-photos figcaption{margin-top:8px;font-size:13px;color:var(--text)}
+@media (max-width:1024px){.space-grid{grid-template-rows:200px 200px}}
+@media (max-width:640px){
+  .space-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .space-grid .big,.space-grid .wide{grid-column:1/3;grid-row:auto}
+  .space-grid .big{aspect-ratio:4/3}.space-grid .wide{aspect-ratio:16/9}
+  .space-grid figure:not(.big):not(.wide){aspect-ratio:1}
+  .acad-photos{grid-template-columns:1fr}
+}

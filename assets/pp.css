@@ -568,3 +568,30 @@ a.card:hover .ph img{transform:scale(1.04)}
 @media (max-width:1024px){
   #quick-side{display:none}
 }
+
+/* ---------- 하위 쪽 첫 화면 배경 사진 · 사진 줄 ---------- */
+.phero.has-bg{background:#fff;overflow:hidden}
+.phero-bg{position:absolute;inset:0}
+.phero-bg img{width:100%;height:100%;object-fit:cover}
+.phero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.92) 36%,rgba(255,255,255,.4) 60%,rgba(255,255,255,0) 78%)}
+.phero.has-bg .phero-in{z-index:1;min-height:min(62vh,560px);align-items:center}
+.phero.has-bg .crumb a,.phero.has-bg .crumb li{color:#4A5562}
+.photo-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 48px}
+.photo-row.two{grid-template-columns:1.4fr 1fr}
+.photo-row figure{margin:0;position:relative;overflow:hidden;border-radius:6px;background:#eee;aspect-ratio:4/3}
+.photo-row.two figure{aspect-ratio:auto;height:320px}
+.photo-row img{display:block;width:100%;height:100%;object-fit:cover}
+.photo-row figcaption{position:absolute;left:0;bottom:0;padding:7px 14px;font-size:13px;font-weight:600;color:#fff;background:rgba(0,30,52,.62)}
+.story-pic{display:inline-block;vertical-align:middle;width:56px;height:56px;margin-right:14px;border-radius:50%;overflow:hidden;background:#eee}
+.story-pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+@media (max-width:1024px){
+  .phero.has-bg .phero-in{min-height:0;padding-bottom:calc(min(62vw,400px) + 28px)}
+  .phero-bg{top:auto;height:min(62vw,400px)}
+  .phero-bg::after{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,0) 32%)}
+  .photo-row.two figure{height:240px}
+}
+@media (max-width:640px){
+  .photo-row,.photo-row.two{grid-template-columns:1fr}
+  .photo-row.two figure{height:auto;aspect-ratio:4/3}
+}
+.story-who{display:inline-flex;align-items:center}

@@ -126,20 +126,35 @@ ul,ol{list-style:none;margin:0;padding:0}
 .acts span{font-size:14px;font-weight:800;letter-spacing:.06em;color:var(--brand)}
 .acts b{font-size:20px;font-weight:700;color:var(--ink);line-height:1.5}
 
-/* 하위 쪽 첫 화면 */
-.phero{position:relative;color:#fff;background:linear-gradient(120deg,var(--wine-2) 0%,var(--wine) 55%,#0B5A8F 100%);overflow:hidden}
-.phero::after{content:"";position:absolute;right:-12%;top:-30%;width:60%;padding-bottom:60%;border-radius:50%;background:radial-gradient(circle,rgba(226,80,122,.28),rgba(226,80,122,0) 65%);pointer-events:none}
-.phero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:56px;padding-top:calc(var(--hd) + 64px);padding-bottom:88px}
+/* 하위 쪽 첫 화면 — 메인과 같은 밝은 바탕 */
+.phero{position:relative;background:linear-gradient(180deg,#FCE8EF 0%,#FDF4F7 70%,#fff 100%);border-bottom:1px solid var(--line)}
+.phero-in{position:relative;display:grid;grid-template-columns:1.1fr .9fr;align-items:end;gap:56px;padding-top:calc(var(--hd) + 56px);padding-bottom:72px}
 .phero-in.solo{grid-template-columns:1fr}
-.crumb{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;font-size:14px;color:rgba(255,255,255,.6)}
-.crumb li+li::before{content:"/";margin-right:8px;color:rgba(255,255,255,.35)}
-.crumb a:hover{color:#fff}
-.phero .eng{display:block;margin:0 0 12px;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brand-l)}
-.phero h1{font-size:clamp(36px,4.2vw,62px);line-height:1.22;font-weight:800;letter-spacing:-.02em}
-.phero-lead{margin:24px 0 0;max-width:620px;font-size:clamp(17px,1.4vw,21px);line-height:1.7;color:rgba(255,255,255,.84)}
-.phero .hero-cta{margin-top:36px}
-.phero-vis{border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-.phero-vis img{width:100%;height:auto}
+.phero-in.solo>div{max-width:820px}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;font-size:14px;color:#7A8592}
+.crumb li+li::before{content:"/";margin-right:8px;color:#B9C0C8}
+.crumb a:hover{color:var(--brand)}
+.crumb [aria-current]{color:var(--ink);font-weight:600}
+.phero .eng{display:block;margin:0 0 12px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
+.phero h1{font-size:clamp(36px,4.2vw,60px);line-height:1.22;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.phero-lead{margin:22px 0 0;max-width:640px;font-size:clamp(17px,1.4vw,20px);line-height:1.75;color:#3E4A57}
+.phero .hero-cta{margin-top:34px}
+.phero-in:not(.solo){padding-bottom:0}
+.phero-in:not(.solo)>div:first-child{padding-bottom:72px}
+.phero-pic{align-self:end;display:flex;justify-content:center}
+.phero-pic img{width:min(100%,460px);filter:drop-shadow(0 24px 34px rgba(0,65,111,.16))}
+
+/* 쪽 안 탭 (같은 그룹 시술 · 의료진 바로가기) */
+.lnb{position:sticky;top:var(--hd);z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.lnb .wrap{display:flex;align-items:center;gap:28px}
+.lnb .wrap>span{flex:none;font-size:14px;font-weight:800;color:var(--brand)}
+.lnb-row{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
+.lnb-row::-webkit-scrollbar{display:none}
+.lnb-row a{position:relative;flex:none;padding:20px 0;font-size:16px;font-weight:600;color:#5A6470;white-space:nowrap;transition:color .2s}
+.lnb-row a small{font-size:13px;color:var(--sub);font-weight:500}
+.lnb-row a:hover{color:var(--ink)}
+.lnb-row a[aria-current]{color:var(--ink);font-weight:800}
+.lnb-row a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--brand)}
 
 /* 직답 블록 */
 .answer{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
@@ -149,6 +164,7 @@ ul,ol{list-style:none;margin:0;padding:0}
 .checks{margin-top:28px;border-top:1px solid var(--line)}
 .checks li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:var(--fs-body)}
 .checks b{color:var(--brand-d);font-weight:700}
+.answer .kick{display:block;margin-bottom:14px;font-size:15px;font-weight:700;color:var(--brand)}
 
 /* 숫자 */
 .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
@@ -276,9 +292,43 @@ a.card:hover .ph img{transform:scale(1.04)}
 .gallery figcaption{padding:16px 20px;font-size:var(--fs-sm);font-weight:600;color:var(--ink)}
 .caution{margin-top:28px;padding:18px 22px;border-radius:12px;background:var(--bg-2);font-size:14px;line-height:1.7;color:var(--mute)}
 
+/* 비교표 */
+.tbl-wrap{overflow-x:auto}
+.tbl.cmp thead th{width:auto;background:var(--ink);color:#fff;font-size:15px;font-weight:700}
+.tbl.cmp tbody th{width:170px}
+.tbl.cmp td:last-child{color:var(--ink);font-weight:600;background:#FFF8FA}
+.tbl.cmp.c3 td:last-child{background:none;font-weight:400;color:var(--text)}
+.ticks.two{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+
+/* 실끗케어 띠 */
+.care{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.care .more{margin-top:28px}
+.care-line{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.care-line li{padding:26px 24px 8px 0}
+.care-line li+li{padding-left:24px;border-left:1px solid #EBD3DB}
+.care-line small{display:block;font-size:14px;font-weight:800;color:var(--brand)}
+.care-line b{display:block;margin-top:8px;font-size:20px;color:var(--ink)}
+.care-line span{display:block;margin-top:6px;font-size:var(--fs-sm);color:var(--mute)}
+
+/* 관련 시술 */
+.prog-list.rel small{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--brand)}
+.prog-list.rel em{display:block;margin-top:4px;font-style:normal;font-size:14px;color:var(--mute)}
+.prog-list.rel b{margin:0}
+.ph2{font-size:26px;color:var(--ink)}
+
+/* 대표원장 이야기 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.story figure{margin:0}
+.story blockquote{height:100%;margin:0;padding:36px 34px;border-radius:16px;background:var(--bg-2);font-size:var(--fs-body);line-height:1.85;color:var(--text)}
+.story blockquote b{display:block;margin-bottom:14px;font-size:var(--fs-h3);line-height:1.45;color:var(--ink)}
+.story-by{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;font-size:var(--fs-sm);color:var(--mute)}
+.career-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.career-cols h3{margin:30px 0 10px}
+
 /* 단계 */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:st}
 .steps li{position:relative;padding:0 24px 0 0}
+.steps.n3{grid-template-columns:repeat(3,1fr)}
 .steps li::before{counter-increment:st;content:"STEP " counter(st,decimal-leading-zero);display:block;margin-bottom:14px;padding-bottom:14px;border-bottom:2px solid var(--ink);font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--brand)}
 .steps h3{font-size:20px;color:var(--ink)}
 .steps p{margin-top:8px;font-size:var(--fs-sm);color:var(--mute)}
@@ -401,7 +451,10 @@ a.card:hover .ph img{transform:scale(1.04)}
   .gnb-in{grid-template-columns:1fr 1fr;gap:28px 24px;padding-bottom:120px}
   html.gnb-on,html.gnb-on body{overflow:hidden}
   .media{grid-template-columns:1fr}
-  .answer,.split,.loc,.profile,.phero-in,.acad,.hero-in{grid-template-columns:1fr;gap:36px}
+  .answer,.split,.loc,.profile,.phero-in,.acad,.hero-in,.care{grid-template-columns:1fr;gap:36px}
+  .phero-in:not(.solo)>div:first-child{padding-bottom:0}.phero-pic img{width:min(80%,380px)}
+  .steps.n3{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
   .hero-in{min-height:0}.hero-tx{padding-bottom:0}.hero-vis img{width:min(86%,440px)}
   .profile .ph{position:static;max-width:420px}
   .rules li{grid-template-columns:70px 1fr;gap:12px 20px}
@@ -439,7 +492,15 @@ a.card:hover .ph img{transform:scale(1.04)}
   .faq summary{padding:22px 40px 22px 34px;font-size:18px}
   .faq summary::before{top:20px}
   .faq .a{padding:0 8px 24px 34px}
-  .steps{grid-template-columns:1fr}
+  .steps,.steps.n3{grid-template-columns:1fr}
+  .ticks.two,.career-cols,.care-line{grid-template-columns:1fr}
+  .care-line li+li{padding-left:0;border-left:0;border-top:1px solid #EBD3DB}
+  .tbl.cmp{min-width:600px}
+  .tbl.cmp tbody th{width:96px}
+  .lnb .wrap>span{display:none}
+  .lnb-row{gap:22px}
+  .phero-in{padding-top:calc(var(--hd) + 32px);padding-bottom:52px}
+  .story blockquote{padding:28px 24px}
   .gnb-in{grid-template-columns:1fr}
   .ft-top{flex-direction:column}
 }

@@ -8,3 +8,22 @@
 
 ## 쪽
 - [메인](https://www.pangpangclinic.com/index.md): 팽팽의원 소개, 특화 시스템, 시술 목록, FAQ, 오시는 길
+- [팽팽 소개 — 실리프팅 하나만 하는 의원](https://www.pangpangclinic.com/about/index.md)
+- [의료진 — 조민영·임지연·권봉식·이종경](https://www.pangpangclinic.com/doctors/index.md)
+- [지점안내 — 신사역 8번 출구 · 대전점](https://www.pangpangclinic.com/location/index.md)
+- [실리프팅 시술 안내](https://www.pangpangclinic.com/lifting/index.md)
+- [핑크리프트 — 시그니처 실리프팅](https://www.pangpangclinic.com/lifting/pink-lift/index.md)
+- [극진리프팅 — 시그니처 실리프팅](https://www.pangpangclinic.com/lifting/geukjin-lifting/index.md)
+- [칠리프팅 — 시그니처 실리프팅](https://www.pangpangclinic.com/lifting/chill-lifting/index.md)
+- [조각실리프팅 — 시그니처 실리프팅](https://www.pangpangclinic.com/lifting/high-definition/index.md)
+- [가슴거상 실리프팅 — 시그니처 실리프팅](https://www.pangpangclinic.com/lifting/breast-lifting/index.md)
+- [콜라겐 채움실 — 스페셜 실리프팅](https://www.pangpangclinic.com/lifting/collagen-thread/index.md)
+- [고난이도 복원센터 — 스페셜 실리프팅](https://www.pangpangclinic.com/lifting/reconstructive/index.md)
+- [실끗케어 — 스페셜 실리프팅](https://www.pangpangclinic.com/lifting/silkkeut-care/index.md)
+- [레이저 실리프팅 — 스페셜 실리프팅](https://www.pangpangclinic.com/lifting/laser-thread/index.md)
+- [팔자복원 실리프팅 — 부위별 실리프팅](https://www.pangpangclinic.com/lifting/smile-line/index.md)
+- [비절개 이마거상 — 부위별 실리프팅](https://www.pangpangclinic.com/lifting/forehead/index.md)
+- [심부볼 실리프팅 — 부위별 실리프팅](https://www.pangpangclinic.com/lifting/buccal-fat/index.md)
+- [이중턱 실리프팅 — 부위별 실리프팅](https://www.pangpangclinic.com/lifting/double-chin/index.md)
+- [코실리프팅 — 부위별 실리프팅](https://www.pangpangclinic.com/lifting/nose-thread/index.md)
+- [중안부 축소 실리프팅 — 부위별 실리프팅](https://www.pangpangclinic.com/lifting/midface/index.md)

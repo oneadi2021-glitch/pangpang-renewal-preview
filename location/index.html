@@ -75,6 +75,7 @@
       <div><dt>진료 시간</dt><dd>평일 09:00–18:00 · 토요일 09:00–15:00<small>점심 13:00–14:00 · 일요일·공휴일 휴진</small></dd></div>
       <div><dt>전화</dt><dd><a href="tel:1660-3300">1660-3300</a><small>카카오톡에서 「팽팽의원」 검색</small></dd></div>
     </dl>
+    <div class="map-embed"><iframe src="https://maps.google.com/maps?q=%ED%8C%BD%ED%8C%BD%EC%9D%98%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C%20121&amp;hl=ko&amp;z=17&amp;output=embed" title="팽팽의원 신사점 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   </div>
 </section>
 <section class="sec" aria-labelledby="route-title">
@@ -110,6 +111,7 @@
       <div><dt>주소</dt><dd>대전광역시 서구 대덕대로 194, 8층<small>시청역 10번 출구 200m(도보 3분) · 탄방역 2번 출구 1km(버스 5분)</small></dd></div>
       <div><dt>진료 시간</dt><dd>평일 10:00–19:00 · 토요일 10:00–16:00<small>점심 13:00–14:00 · 일요일·공휴일 휴진</small></dd></div>
     </dl>
+    <div class="map-embed"><iframe src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC%20%EB%8C%80%EB%8D%95%EB%8C%80%EB%A1%9C%20194&amp;hl=ko&amp;z=17&amp;output=embed" title="팽팽의원 대전점 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   </div>
 </section>
 <section class="sec" aria-labelledby="faq-title">
@@ -180,6 +182,8 @@
   d.addEventListener('keydown',function(ev){if(ev.key==='Escape')tg(false)});
   d.querySelectorAll('.gnb a').forEach(function(a){a.addEventListener('click',function(){tg(false)})});
   d.querySelectorAll('.hs').forEach(function(s){var t=s.querySelector('.hs-track');s.querySelectorAll('.hs-nav button').forEach(function(b){b.addEventListener('click',function(){t.scrollBy({left:(b.classList.contains('prev')?-1:1)*t.clientWidth*.8,behavior:'smooth'})})})});
+  var hb=d.querySelectorAll('.hero-bg img');
+  if(hb.length>1&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){var hi=0;setInterval(function(){if(d.hidden)return;hb[hi].classList.remove('on');hi=(hi+1)%hb.length;hb[hi].classList.add('on')},6000)}
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});d.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else{d.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
 })();
 </script>

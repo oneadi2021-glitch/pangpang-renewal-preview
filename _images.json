@@ -35,6 +35,18 @@
   "photo/lobby.jpg",
   2200
  ],
+ "hero-lobby": [
+  "photo/lobby.jpg",
+  2600
+ ],
+ "hero-pink": [
+  "photo/hero-pink.jpg",
+  2600
+ ],
+ "hero-room": [
+  "photo/hero-room.jpg",
+  2600
+ ],
  "sp-lounge": [
   "photo/lounge.jpg",
   1600

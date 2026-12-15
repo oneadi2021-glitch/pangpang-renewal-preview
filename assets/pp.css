@@ -506,7 +506,7 @@ a.card:hover .ph img{transform:scale(1.04)}
 }
 
 /* ---------- 메인 사진 (원내·학술) ---------- */
-.space-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.space-grid{display:grid;grid-template-columns:1.7fr 1fr;grid-template-rows:250px 250px;gap:12px}
 .space-grid figure,.acad-photos figure{margin:0;position:relative}
 .space-grid figure{overflow:hidden;border-radius:6px;background:#eee}
 .space-grid .big{grid-row:1/3}
@@ -524,3 +524,30 @@ a.card:hover .ph img{transform:scale(1.04)}
   .space-grid figure:not(.big):not(.wide){aspect-ratio:1}
   .acad-photos{grid-template-columns:1fr}
 }
+
+/* ---------- 첫 화면: 로비 사진 전면 (2026-12-15 A안) ---------- */
+.hero{background:#fff}.hero::before{display:none}
+.hero-top{position:relative}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;opacity:0;transition:opacity 1.6s ease}
+.hero-bg img.on{opacity:1}
+.hero-bg .s-pink{object-position:100% 50%}
+.hero-bg .s-room{object-position:70% 60%}
+.hero-bg::after{z-index:1;content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.9) 34%,rgba(255,255,255,.35) 58%,rgba(255,255,255,0) 75%)}
+.hero .hero-in{grid-template-columns:1fr;align-items:center;z-index:2}
+.hero .hero-tx{padding-bottom:0}
+@media (max-width:1024px){
+  .hero .hero-in{min-height:0;padding-bottom:calc(min(66vw,440px) + 32px)}
+  .hero-bg{top:auto;height:min(66vw,440px)}
+  .hero-bg .s-lobby{object-position:62% 50%}
+  .hero-bg .s-pink{object-position:88% 50%}
+  .hero-bg::after{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,0) 30%)}
+}
+@media (max-width:640px){.space-grid{grid-template-columns:1fr 1fr}}
+
+/* ---------- 소개 사진 · 지도 임베드 ---------- */
+.answer-pic{margin-top:40px;max-width:460px;padding:28px 28px 0;border-radius:8px;background:linear-gradient(180deg,#FCE8EF 0%,#FDF3F6 100%);display:flex;justify-content:center}
+.answer-pic img{display:block;width:100%;height:auto}
+.map-embed{grid-column:1/-1;margin-top:-16px;border-radius:8px;overflow:hidden;border:1px solid rgba(0,65,111,.12);background:#eef1f4;height:400px}
+.map-embed iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:1024px){.answer-pic{max-width:420px}.map-embed{height:320px}}
